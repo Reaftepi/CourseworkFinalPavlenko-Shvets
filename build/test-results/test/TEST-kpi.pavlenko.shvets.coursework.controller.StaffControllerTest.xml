@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="kpi.pavlenko.shvets.coursework.controller.StaffControllerTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-05-20T16:56:36.282Z" hostname="DESKTOP-MJO9OOU" time="0.355">
+  <properties/>
+  <testcase name="create_shouldHandleServiceException()" classname="kpi.pavlenko.shvets.coursework.controller.StaffControllerTest" time="0.011"/>
+  <testcase name="create_shouldCreateStaffAndRedirect_whenValidData()" classname="kpi.pavlenko.shvets.coursework.controller.StaffControllerTest" time="0.005"/>
+  <testcase name="delete_shouldDeleteStaffAndRedirect()" classname="kpi.pavlenko.shvets.coursework.controller.StaffControllerTest" time="0.004"/>
+  <testcase name="staffEndpoints_shouldBeForbiddenForPatient()" classname="kpi.pavlenko.shvets.coursework.controller.StaffControllerTest" time="0.002"/>
+  <testcase name="update_shouldHandleServiceException()" classname="kpi.pavlenko.shvets.coursework.controller.StaffControllerTest" time="0.006"/>
+  <testcase name="staffEndpoints_shouldBeForbiddenForDoctor()" classname="kpi.pavlenko.shvets.coursework.controller.StaffControllerTest" time="0.003"/>
+  <testcase name="editForm_shouldReturnEditForm_whenStaffExists()" classname="kpi.pavlenko.shvets.coursework.controller.StaffControllerTest" time="0.026"/>
+  <testcase name="update_shouldUpdateStaffAndRedirect()" classname="kpi.pavlenko.shvets.coursework.controller.StaffControllerTest" time="0.005"/>
+  <testcase name="newForm_shouldReturnNewStaffForm()" classname="kpi.pavlenko.shvets.coursework.controller.StaffControllerTest" time="0.007"/>
+  <testcase name="editForm_shouldHandleStaffNotFound()" classname="kpi.pavlenko.shvets.coursework.controller.StaffControllerTest" time="0.003"/>
+  <testcase name="list_shouldReturnStaffListView()" classname="kpi.pavlenko.shvets.coursework.controller.StaffControllerTest" time="0.012"/>
+  <testcase name="delete_shouldHandleServiceException()" classname="kpi.pavlenko.shvets.coursework.controller.StaffControllerTest" time="0.004"/>
+  <testcase name="staffEndpoints_shouldRequireAuthentication()" classname="kpi.pavlenko.shvets.coursework.controller.StaffControllerTest" time="0.003"/>
+  <system-out><![CDATA[2026-05-20T16:56:36.284Z  INFO 9212 --- [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kpi.pavlenko.shvets.coursework.controller.StaffControllerTest]: StaffControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-05-20T16:56:36.289Z  INFO 9212 --- [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kpi.pavlenko.shvets.coursework.CourseworkApplication for test class kpi.pavlenko.shvets.coursework.controller.StaffControllerTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.6)
+
+2026-05-20T16:56:36.305Z  INFO 9212 --- [    Test worker] k.p.s.c.controller.StaffControllerTest   : Starting StaffControllerTest using Java 21.0.11 with PID 9212 (started by wolfr in D:\coursework-main)
+2026-05-20T16:56:36.305Z  INFO 9212 --- [    Test worker] k.p.s.c.controller.StaffControllerTest   : No active profile set, falling back to 1 default profile: "default"
+2026-05-20T16:56:36.493Z  INFO 9212 --- [    Test worker] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@3b2bc1cd, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@14fe3663, org.springframework.security.web.context.SecurityContextHolderFilter@40a75caf, org.springframework.security.web.header.HeaderWriterFilter@6f52b95a, org.springframework.web.filter.CorsFilter@498ad9fe, org.springframework.security.web.csrf.CsrfFilter@2f57b8, org.springframework.security.web.authentication.logout.LogoutFilter@6f22c8e0, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@42b764b3, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@2f816d78, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@556389bb, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@30e1be80, org.springframework.security.web.session.SessionManagementFilter@3a4f4ec9, org.springframework.security.web.access.ExceptionTranslationFilter@c8c78a3, org.springframework.security.web.access.intercept.AuthorizationFilter@28be456]
+2026-05-20T16:56:36.495Z  WARN 9212 --- [    Test worker] o.s.s.c.a.web.builders.WebSecurity       : You are asking Spring Security to ignore Ant [pattern='/forgot-password']. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2026-05-20T16:56:36.495Z  INFO 9212 --- [    Test worker] o.s.s.web.DefaultSecurityFilterChain     : Will not secure Ant [pattern='/forgot-password']
+2026-05-20T16:56:36.495Z  WARN 9212 --- [    Test worker] o.s.s.c.a.web.builders.WebSecurity       : You are asking Spring Security to ignore Ant [pattern='/reset-password']. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2026-05-20T16:56:36.495Z  INFO 9212 --- [    Test worker] o.s.s.web.DefaultSecurityFilterChain     : Will not secure Ant [pattern='/reset-password']
+2026-05-20T16:56:36.495Z  WARN 9212 --- [    Test worker] o.s.s.c.a.web.builders.WebSecurity       : You are asking Spring Security to ignore Ant [pattern='/css/**']. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2026-05-20T16:56:36.495Z  INFO 9212 --- [    Test worker] o.s.s.web.DefaultSecurityFilterChain     : Will not secure Ant [pattern='/css/**']
+2026-05-20T16:56:36.495Z  WARN 9212 --- [    Test worker] o.s.s.c.a.web.builders.WebSecurity       : You are asking Spring Security to ignore Ant [pattern='/js/**']. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2026-05-20T16:56:36.495Z  INFO 9212 --- [    Test worker] o.s.s.web.DefaultSecurityFilterChain     : Will not secure Ant [pattern='/js/**']
+2026-05-20T16:56:36.495Z  WARN 9212 --- [    Test worker] o.s.s.c.a.web.builders.WebSecurity       : You are asking Spring Security to ignore Ant [pattern='/images/**']. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2026-05-20T16:56:36.495Z  INFO 9212 --- [    Test worker] o.s.s.web.DefaultSecurityFilterChain     : Will not secure Ant [pattern='/images/**']
+2026-05-20T16:56:36.528Z  INFO 9212 --- [    Test worker] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-05-20T16:56:36.528Z  INFO 9212 --- [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-05-20T16:56:36.529Z  INFO 9212 --- [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-05-20T16:56:36.535Z  INFO 9212 --- [    Test worker] k.p.s.c.controller.StaffControllerTest   : Started StaffControllerTest in 0.244 seconds (process running for 12.881)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
