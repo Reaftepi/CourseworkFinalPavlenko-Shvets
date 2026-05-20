@@ -40,24 +40,16 @@ dependencies {
     runtimeOnly 'com.h2database:h2'
 
 
-    // Явно додаємо Jakarta Annotation API для @Nonnull
     implementation 'jakarta.annotation:jakarta.annotation-api:2.1.1'
-    // org.jspecify:jspecify видалено, оскільки воно не потрібне і може викликати конфлікти
 
-    // Основна залежність для тестування.
-    // Включає JUnit Jupiter, Mockito Core, AssertJ, Hamcrest, Spring Test.
     testImplementation 'org.springframework.boot:spring-boot-starter-test:3.2.6'
 
-    // Явно додаємо Spring Security Test (для @WithMockUser, csrf())
     testImplementation 'org.springframework.security:spring-security-test:6.2.4'
 
-    // Явно додаємо Mockito JUnit Jupiter (для @Mock, @InjectMocks)
     testImplementation 'org.mockito:mockito-junit-jupiter:5.7.0'
 
-    // Явно додаємо Hamcrest Library (для equalTo, hasProperty)
     testImplementation 'org.hamcrest:hamcrest-library:2.2'
 
-    // Явно додаємо Spring Test (для MockMultipartFile, якщо starter-test не справляється)
     testImplementation 'org.springframework:spring-test:6.1.8'
 
 
